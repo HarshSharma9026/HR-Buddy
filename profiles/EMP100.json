@@ -1,0 +1,27 @@
+{
+  "name": "",
+  "user_id": "EMP100",
+  "department": "",
+  "created_at": "2026-04-21T14:32:19",
+  "last_active": "2026-04-21T20:14:15",
+  "questions_asked": 15,
+  "sessions": 0,
+  "recent_topics": [
+    "Reimbursements: Travel, Food, and Business Expenses",
+    "Salary Structure, Payroll, and Payslip",
+    "Resignation, Notice Period, and Full and Final Settlement",
+    "Annual Leave and Casual Leave Policy",
+    "Sick Leave and Medical Leave Policy"
+  ],
+  "frequently_asked": {
+    "Sick Leave and Medical Leave Policy": 2,
+    "Annual Leave and Casual Leave Policy": 2,
+    "Resignation, Notice Period, and Full and Final Settlement": 2,
+    "Code of Conduct and Workplace Ethics": 2,
+    "Work From Home and Hybrid Work Policy": 1,
+    "Grievance Redressal and HR Helpdesk": 2,
+    "Performance Appraisal and Increment Policy": 2,
+    "Salary Structure, Payroll, and Payslip": 1,
+    "Reimbursements: Travel, Food, and Business Expenses": 1
+  }
+}
